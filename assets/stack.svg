@@ -17,7 +17,7 @@
 
     <rect x="202" y="0" width="186" height="58" rx="8" fill="#111824" stroke="#21262d" />
     <text x="216" y="22" fill="#8b949e" font-size="10.5">BUILD TARGETS</text>
-    <text x="216" y="45" fill="#3fb950" font-size="18" font-weight="700">Web · .EXE · .APK</text>
+    <text x="216" y="45" fill="#3fb950" font-size="15.5" font-weight="700">Web · .EXE · .APK</text>
 
     <rect x="404" y="0" width="186" height="58" rx="8" fill="#111824" stroke="#21262d" />
     <text x="418" y="22" fill="#8b949e" font-size="10.5">CORE STACK</text>
