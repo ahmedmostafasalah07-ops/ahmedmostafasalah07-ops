@@ -2,9 +2,10 @@
 
 # Hi, I'm Ahmed Mostafa 👋
 
-### Computer Science Student · Full-Stack & Cross-Platform Software Engineer
+### Full-Stack & Cross-Platform Developer · Computer Science @ AASTMT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mostafa-226053453)
+[![Live CV](https://img.shields.io/badge/Interactive_CV-1D4ED8?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://ahmedmostafasalah07-ops.github.io)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedmostafasalah07@gmail.com)
 
 </div>
@@ -13,11 +14,11 @@
 
 ### About Me
 
-- 🎓 **Computer Science Undergraduate** based in **Cairo, Egypt**
+- 🎓 **Computer Science Undergraduate** at **Arab Academy for Science, Technology and Maritime Transport (AASTMT)** — Cairo, Egypt
 - 💻 Building end-to-end **full-stack web, desktop (`.exe`), mobile (`.apk`), and offline PWA** applications
 - 🌍 Specialized in **bilingual English / Arabic (RTL) product architecture**, cloud backends with **Supabase PostgreSQL & RLS**, and high-conversion **Next.js / TypeScript** interfaces
-- 🚀 Shipped live production demos for sports performance, healthcare SaaS, and e-commerce platforms on **Vercel**
-- 🎯 Open to **Software Engineering Internships** and **Junior Full-Stack Developer** opportunities
+- 🚀 Shipped live production platforms for sports performance, healthcare SaaS, and e-commerce on **Vercel**
+- 🎯 Open to **Software Engineering Internships**, **Junior Full-Stack Roles**, and **Freelance SaaS / Web Projects**
 
 ---
 
@@ -66,5 +67,5 @@
 ---
 
 <div align="center">
-  <sub>Connect with me on <a href="https://www.linkedin.com/in/ahmed-mostafa-226053453">LinkedIn</a> or reach out via <a href="mailto:ahmedmostafasalah07@gmail.com">email</a>.</sub>
+  <sub>View my <a href="https://ahmedmostafasalah07-ops.github.io">1-page interactive CV</a> or connect with me on <a href="https://www.linkedin.com/in/ahmed-mostafa-226053453">LinkedIn</a>.</sub>
 </div>
