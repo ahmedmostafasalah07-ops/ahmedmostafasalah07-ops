@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" role="img" aria-label="ahmed@aastmt ~ $ ./stack.sh --metrics">
+  <rect x="1" y="1" width="838" height="162" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+
+  <!-- Top Chrome -->
+  <path d="M1 13 C1 6.4 6.4 1 13 1 H827 C833.6 1 839 6.4 839 13 V34 H1 Z" fill="#161b22" />
+  <line x1="1" y1="34" x2="839" y2="34" stroke="#30363d" stroke-width="1" />
+  <circle cx="22" cy="17.5" r="5" fill="#ff5f56" />
+  <circle cx="38" cy="17.5" r="5" fill="#ffbd2e" />
+  <circle cx="54" cy="17.5" r="5" fill="#27c93f" />
+  <text x="420" y="21.5" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ahmed@aastmt ~ $ ./stack.sh --shipped</text>
+
+  <!-- 4 Metric Boxes -->
+  <g transform="translate(24, 48)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="0" y="0" width="186" height="58" rx="8" fill="#111824" stroke="#21262d" />
+    <text x="14" y="22" fill="#8b949e" font-size="10.5">LIVE ON VERCEL</text>
+    <text x="14" y="45" fill="#38bdf8" font-size="19" font-weight="700">3 Platforms</text>
+
+    <rect x="202" y="0" width="186" height="58" rx="8" fill="#111824" stroke="#21262d" />
+    <text x="216" y="22" fill="#8b949e" font-size="10.5">BUILD TARGETS</text>
+    <text x="216" y="45" fill="#3fb950" font-size="18" font-weight="700">Web · .EXE · .APK</text>
+
+    <rect x="404" y="0" width="186" height="58" rx="8" fill="#111824" stroke="#21262d" />
+    <text x="418" y="22" fill="#8b949e" font-size="10.5">CORE STACK</text>
+    <text x="418" y="45" fill="#f0f6fc" font-size="16.5" font-weight="700">Next.js · TS · SQL</text>
+
+    <rect x="606" y="0" width="186" height="58" rx="8" fill="#111824" stroke="#21262d" />
+    <text x="620" y="22" fill="#8b949e" font-size="10.5">UX SPECIALTY</text>
+    <text x="620" y="45" fill="#fbbf24" font-size="17" font-weight="700">Bilingual EN / AR</text>
+  </g>
+
+  <!-- Tech Distribution Bar -->
+  <g transform="translate(24, 120)">
+    <clipPath id="barClip"><rect x="0" y="0" width="792" height="9" rx="4.5" /></clipPath>
+    <g clip-path="url(#barClip)">
+      <rect x="0" y="0" width="300" height="9" fill="#3178c6" />
+      <rect x="300" y="0" width="215" height="9" fill="#f7df1e" />
+      <rect x="515" y="0" width="160" height="9" fill="#3ecf8e" />
+      <rect x="675" y="0" width="117" height="9" fill="#38bdf8" />
+    </g>
+
+    <g transform="translate(0, 25)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8b949e">
+      <circle cx="5" cy="-4" r="4" fill="#3178c6" /><text x="15" y="0">TypeScript / Next.js</text>
+      <circle cx="195" cy="-4" r="4" fill="#f7df1e" /><text x="205" y="0">JavaScript / Electron / Capacitor</text>
+      <circle cx="465" cy="-4" r="4" fill="#3ecf8e" /><text x="475" y="0">Supabase / PostgreSQL</text>
+      <circle cx="660" cy="-4" r="4" fill="#38bdf8" /><text x="670" y="0">Tailwind / RTL UI</text>
+    </g>
+  </g>
+</svg>
