@@ -36,9 +36,9 @@ ahmed@github ~ $ ./links.sh
 ```
 
 <p>
-  <a href="https://ahmedmostafasalah07-ops.github.io"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
+  <a href="https://ahmedmostafasalah07-ops.github.io/ahmed-farhan/"><img src="https://img.shields.io/badge/Personal_Site_%2325-0d1117?style=for-the-badge&logo=vercel&logoColor=f59e0b" alt="Personal Site" /></a>
+  <a href="https://ahmedmostafasalah07-ops.github.io"><img src="https://img.shields.io/badge/Tech_Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Tech Portfolio" /></a>
   <a href="https://ahmedmostafasalah07-ops.github.io/cv.html"><img src="https://img.shields.io/badge/CV_%2F_Resume-1d4ed8?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="CV / Resume" /></a>
   <a href="https://www.linkedin.com/in/ahmed-mostafa-226053453"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ahmedmostafasalah07@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/ahmedmostafasalah07-ops?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-161b22?style=for-the-badge&logo=github&logoColor=white" alt="All Repos" /></a>
 </p>
