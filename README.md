@@ -1,8 +1,8 @@
+<p align="center">
+  <img src="banner.png" alt="Ahmed Mostafa — Full-Stack & Cross-Platform Engineer" width="100%" />
+</p>
+
 <div align="center">
-
-# Hi, I'm Ahmed Mostafa 👋
-
-### Full-Stack & Cross-Platform Developer · Computer Science @ AASTMT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mostafa-226053453)
 [![Live CV](https://img.shields.io/badge/Interactive_CV-1D4ED8?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://ahmedmostafasalah07-ops.github.io)
