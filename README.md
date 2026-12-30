@@ -26,10 +26,10 @@ ahmed@github ~ $ ls ./projects
 
 | Project | Stack | What it is |
 |---|---|---|
-| [🏋️ RE Sport Hub × Health OS](https://github.com/ahmedmostafasalah07-ops/RE-Sport-Hub) | Next.js 15 · TS · Supabase | Bilingual (EN/AR RTL) athlete ecosystem & clinic OS with Athlete, Doctor & 13-module Admin portals, Tele-Queueing Lobby TV, 3D QR Health Card, GPS booking & doctor-reviewed AI Coach ([Live Demo](https://resport-hub-website.vercel.app)) |
+| [🏋️ RE Sport Hub × Health OS](https://github.com/ahmedmostafasalah07-ops/RE-Sport-Hub) | Next.js 15 · TS · Supabase | Bilingual (EN/AR RTL) athlete ecosystem & clinic OS with Athlete, Doctor & 13-module Admin portals, Tele-Queueing Lobby TV, 3D QR Health Card, GPS booking & doctor-reviewed AI Coach |
 | [🏥 Health Hub Clinic OS](https://github.com/ahmedmostafasalah07-ops/health-hub-clinic-platform) | JS · Supabase RLS · Vercel · Electron · Capacitor | White-label clinic & Vondera e-commerce booking platform across Web, Offline PWA, Windows (`.exe`) & Android (`.apk`) with 4 languages, dynamic multi-clinic Primary Admin & custom access codes, deactivate/delete account lifecycle, Vondera webhooks & storefront blocks, digital Rx PDFs & `.xlsx` exports |
-| [🖤 no comment. Storefront](https://github.com/ahmedmostafasalah07-ops/nocomment-redesign) | HTML5 · CSS3 · Vanilla JS | Zero-dependency responsive bilingual (EN/AR RTL) fashion storefront with predictive search, split-size bundle builder, slide-out cart/wishlist & order tracking modals ([Live Demo](https://nocomment-redesign.vercel.app)) |
-| [🧥 ASILI Streetwear Redesign](https://ahmedmostafasalah07-ops.github.io) | Next.js 15 · TS · Tailwind | Conversion-focused Egyptian streetwear prototype with Franco-Arabic fuzzy search, Height/Weight/Drape Size Finder, -10% bundles & Egypt shipping estimator |
+| [🖤 no comment. Storefront](https://github.com/ahmedmostafasalah07-ops/nocomment-redesign) | HTML5 · CSS3 · Vanilla JS | Zero-dependency responsive bilingual (EN/AR RTL) fashion storefront with predictive search, split-size bundle builder, slide-out cart/wishlist & order tracking modals |
+| [🧥 ASILI Streetwear Redesign](https://github.com/ahmedmostafasalah07-ops/ahmedmostafasalah07-ops.github.io) | Next.js 15 · TS · Tailwind | Conversion-focused Egyptian streetwear prototype with Franco-Arabic fuzzy search, Height/Weight/Drape Size Finder, -10% bundles & Egypt shipping estimator |
 
 ```bash
 ahmed@github ~ $ ./links.sh
